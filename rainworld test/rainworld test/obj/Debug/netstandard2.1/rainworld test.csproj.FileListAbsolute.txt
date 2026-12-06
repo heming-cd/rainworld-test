@@ -1,0 +1,80 @@
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\rainworld test.deps.json
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\rainworld test.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\rainworld test.pdb
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\BepInEx.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\HOOKS-Assembly-CSharp.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\PUBLIC-Assembly-CSharp.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.CoreModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.InputLegacyModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AudioModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ParticleSystemModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.PhysicsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityWebRequestModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.GameCenterModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UIModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityWebRequestWWWModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ImageConversionModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityWebRequestAudioModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ScreenCaptureModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AssetBundleModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.IMGUIModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\Mono.Cecil.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\0Harmony.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\MonoMod.Utils.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.DSPGraphModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityCurlModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TLSModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UIElementsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AndroidJNIModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AccessibilityModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityConnectModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AIModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityAnalyticsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityAnalyticsCommonModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.PerformanceReportingModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.Physics2DModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.AnimationModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.SharedInternalsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TextRenderingModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ClothModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ClusterInputModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ClusterRendererModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.CrashReportingModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TilemapModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TerrainModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.VFXModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.VideoModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.VRModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.GridModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.SubsystemsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.JSONSerializeModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.LocalizationModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UNETModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityWebRequestAssetBundleModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UnityWebRequestTextureModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.DirectorModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.VirtualTexturingModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.SpriteMaskModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.StreamingModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TerrainPhysicsModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.TextCoreModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.SpriteShapeModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.UIElementsNativeModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.VehiclesModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.WindModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.XRModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.ARModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\UnityEngine.InputModule.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\BepInEx.xml
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\0Harmony.xml
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\bin\Debug\netstandard2.1\MonoMod.Utils.xml
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.sourcelink.json
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworl.7BB71328.Up2Date
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.dll
+C:\Users\Administrator\source\repos\rainworld test\rainworld test\obj\Debug\netstandard2.1\rainworld test.pdb
